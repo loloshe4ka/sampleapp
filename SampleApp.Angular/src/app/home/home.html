@@ -1,0 +1,6 @@
+@if(authService.currentUser() != null) {
+    <h1> Добро пожаловать, {{ authService.currentUser()?.login }} </h1>
+}
+@else {
+<h1> Добро пожаловать </h1>
+}
